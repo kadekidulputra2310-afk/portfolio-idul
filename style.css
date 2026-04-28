@@ -1,0 +1,12 @@
+.about-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Sangat penting agar foto tidak distorsi */
+  filter: grayscale(20%) contrast(1.1); /* Efek opsional agar senada dengan tema dark */
+  transition: var(--transition);
+}
+
+.about-image-wrap:hover img {
+  filter: grayscale(0%) contrast(1);
+  transform: scale(1.05);
+}
